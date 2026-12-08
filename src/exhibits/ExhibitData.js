@@ -1,0 +1,12 @@
+export const exhibits = [
+ {id:'venus',name:'Venus of the Atrium',period:'c. 120 CE',material:'Carrara marble',category:'Roman sculpture',description:'A graceful classical figure celebrating proportion, drapery, and idealized form.'},
+ {id:'bust',name:'Bronze Philosopher',period:'c. 180 CE',material:'Patinated bronze',category:'Portrait bust',description:'A reflective portrait made with lost-wax casting, showing the dignity of a learned citizen.'},
+ {id:'tablet',name:'Cuneiform Tablet',period:'c. 1900 BCE',material:'Fired clay',category:'Ancient writing',description:'A trade record impressed with a reed stylus, preserving a transaction from Mesopotamia.'},
+ {id:'sun',name:'Sun Disc Amulet',period:'c. 1300 BCE',material:'Gold leaf and faience',category:'Ritual object',description:'A small ceremonial amulet whose shining form evokes renewal and the daily passage of the sun.'},
+ {id:'river',name:'River at Dusk',artist:'Elise Maren',period:'1874',material:'Oil on canvas',category:'Landscape painting',style:'Impressionism',atlas:1,description:'Layered brushwork turns reflected evening light into a quiet, atmospheric landscape.'},
+ {id:'geometry',name:'Study in Geometry',artist:'Arun Mehta',period:'1922',material:'Oil on canvas',category:'Modern art',style:'Geometric abstraction',atlas:0,description:'A bold composition that explores balance, colour, and the visual rhythm of simple forms.'},
+ {id:'botanical',name:'Ceramic Garden',artist:'Mira Sen',period:'1931',material:'Oil on canvas',category:'Traditional still life',style:'Classical oil painting',atlas:2,description:'A careful study of flowers, fruit and painted ceramic forms, composed in a tradition of domestic still-life painting.'},
+ {id:'temple',name:'Temple Above the Valley',artist:'R. K. Iyer',period:'1962',material:'Oil on canvas',category:'Historical landscape',style:'Indian modernism',atlas:3,description:'A monumental landscape that connects temple architecture, mountain light and the long memory of place.'},
+ {id:'sentinel',name:'The Sentinel',period:'2024',material:'Polished steel',category:'Contemporary sculpture',description:'A mirrored abstract sculpture that changes with the visitor and the courtyard light.'},
+ {id:'vessel',name:'Celadon Vessel',period:'12th century',material:'Glazed stoneware',category:'Ceramic',description:'Its subtle green glaze and spare silhouette reveal the refinement of high-fired ceramic craft.'}
+];
